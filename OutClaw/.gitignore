@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+.log/
+
+# Event bus
+.event_bus/
+
+# Backups
+backups/
+
+# Exports
+exports/
+
+# Data
+data/
+
+# Staged chunks
+StagedChunks/
+
+# Scout swarm
+scout_swarm/
+
+# OS
+.DS_Store
+Thumbs.db

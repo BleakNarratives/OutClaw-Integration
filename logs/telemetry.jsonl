@@ -1,0 +1,15 @@
+{"timestamp": "2026-07-28T16:50:43Z", "mem_free_mb": 203, "load": " 7.03, 3.64, 3.15"}
+{"timestamp": "2026-07-28T16:50:44Z", "mem_free_mb": 191, "load": " 7.03, 3.64, 3.15"}
+{"timestamp": "2026-07-28T16:50:45Z", "mem_free_mb": 222, "load": " 7.03, 3.64, 3.15"}
+{"timestamp": "2026-07-28T17:02:04Z", "mem_free_mb": 187, "load": " 3.17, 3.80, 3.70"}
+{"event": "SUCCESS", "cascade_id": 1, "duration_sec": 1}
+{"timestamp": "2026-07-28T17:02:05Z", "mem_free_mb": 179, "load": " 3.17, 3.80, 3.70"}
+{"event": "SUCCESS", "cascade_id": 2, "duration_sec": 1}
+{"timestamp": "2026-07-28T17:02:07Z", "mem_free_mb": 173, "load": " 3.08, 3.77, 3.69"}
+{"event": "SUCCESS", "cascade_id": 3, "duration_sec": 1}
+{"timestamp": "2026-07-28T20:52:53Z", "mem_free_mb": 184, "load": " 2.39, 3.86, 4.06"}
+{"event": "SUCCESS", "cascade_id": 1, "duration_sec": 1}
+{"timestamp": "2026-07-28T20:52:54Z", "mem_free_mb": 167, "load": " 2.39, 3.86, 4.06"}
+{"event": "SUCCESS", "cascade_id": 2, "duration_sec": 1}
+{"timestamp": "2026-07-28T20:52:55Z", "mem_free_mb": 143, "load": " 2.44, 3.85, 4.05"}
+{"event": "SUCCESS", "cascade_id": 3, "duration_sec": 1}

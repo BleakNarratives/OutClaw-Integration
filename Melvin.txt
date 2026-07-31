@@ -1,0 +1,64 @@
+
+Model:  Juris-Swarm: Operational Spec Sheet
+
+For: Melissa | Case Strategy: Pro Se Litigant Assistant
+
+This document details the command-line interface (CLI) protocols for the Juris-Swarm engine. 
+
+Execute these commands in your Termux instance to manage the case.
+
+---
+
+1. Environment Readiness (Setup)
+
+Ensure all paths are mapped and the environment is synchronized.
+*  Initialize Sync (Rclone Cloud Hub):
+    rclone sync cloud:Juris-Swarm /storage/emulated/0/RootBase/
+*  Install/Enable Litigation Skill:
+    gemini skills install /storage/emulated/0/RootBase/legal-litigation-drafting.skill --scope user
+    /skills reload
+
+---
+
+2. The Operational Pipeline (Core Command)
+
+Initiate the autonomous ingestion, audit, and refinement loop.
+*  Master Pipeline:
+    python3 /storage/emulated/0/RootBase/src/master_orchestrator.py
+    
+What this does:
+1.  Runs Sentinel to pull new filings.
+2.  Runs Grievance Auditor to check for procedural malpractice.
+3.  Runs MOLT-v7 to recursively refine the pleading if defects are detected.
+
+---
+
+3. Drafting & Tactical Pleading
+
+Use these tools for drafting motions or challenging the record.
+*  Autonomous Drafting (draft_motion):
+    python3 /storage/emulated/0/RootBase/src/core/draft_motion.py "Melissa [Last Name]" "Insert your procedural facts here" > Melissa_Motion.txt
+*  Jurisdictional/Audio Training (Hands-Free):
+    python3 /storage/emulated/0/RootBase/legal-litigation-drafting/scripts/drive_by_audio.py
+
+---
+
+4. Records & Malpractice Audit
+
+Keep the record clean.
+*  View Litigation History:
+    cat /storage/emulated/0/RootBase/docs/WHO_DID_WHAT.md
+*  View Swarm Roadmap/Architecture:
+    cat /storage/emulated/0/RootBase/docs/swarm_architecture.md
+
+---
+
+5. Troubleshooting / Emergencies
+
+*  Permissions Blocked? Run chmod +x on the binary/script to ensure execution rights:
+    chmod +x /storage/emulated/0/RootBase/zeroclaw_android_final/bin/zeroclaw
+*  Sync Issues? Verify your rclone remote name (cloud in this spec) and run rclone listremotes.
+
+---
+
+Operational Readiness: The system is tuned. You are prepared to ingest evidence, audit the opposition's malpractice, and draft procedurally sound filings. Stand by for trial operations.

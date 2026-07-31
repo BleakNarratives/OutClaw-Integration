@@ -1,0 +1,6 @@
+{
+  "swarming_enabled": true,
+  "runtime_env": "termux",
+  "cascade_monitoring": true,
+  "telemetry_active": true
+}
