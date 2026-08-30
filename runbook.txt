@@ -1,0 +1,36 @@
+OUTCLAW-INTEGRATION — OPERATIONAL RUNBOOK
+=========================================
+
+PURPOSE
+-------
+OutClaw integration layer — bridges ADB (Android Debug Bridge) with local LLM
+operations. Provides setup for Hermes Android integration.
+
+KEY DOCUMENTS
+-------------
+README.md       — Project overview
+SETUP.md        — Setup instructions
+ADB-BRIDGE.md   — Android Debug Bridge integration
+LOCAL-LLM.md    — Local LLM configuration
+USE-CASES.md    — Usage scenarios
+hermes.md       — Hermes integration
+
+SAFE OPERATIONS
+---------------
+# Review ADB bridge setup
+cat ADB-BRIDGE.md
+
+# Check if any config files exist
+ls -la config/ 2>/dev/null || echo "No config directory"
+
+DANGEROUS OPERATIONS
+--------------------
+- ADB operations can modify Android devices — review ADB-BRIDGE.md first
+- Local LLM may consume significant resources
+- Do NOT connect to unknown Android devices via ADB
+
+RECOVERY NOTES
+--------------
+- This is an integration layer, not a standalone application
+- Depends on ADB and local LLM availability
+- Hermes integration ties into the Hermes-Android project
