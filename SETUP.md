@@ -95,7 +95,7 @@ os.homedir = function() {
 };
 EOF
 
-echo 'export NODE_OPTIONS="--require /data/data/com.termux/files/home/.openclaw/bionic-bypass.js --max-old-space-size=5632"' >> ~/.bashrc
+echo 'export NODE_OPTIONS="--require ~/.openclaw/bionic-bypass.js --max-old-space-size=5632"' >> ~/.bashrc
 source ~/.bashrc
 ```
 
